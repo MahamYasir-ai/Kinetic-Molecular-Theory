@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Theory Lecture Studio",
+  "description": "University-grade Grade 9 Matric Physics lecture deck, interactive particle simulations, and editable PowerPoint exporter on the Kinetic Molecular Theory of Matter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
